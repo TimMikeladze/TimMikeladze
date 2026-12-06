@@ -34,6 +34,7 @@
 
 ## Packages
 
+- 📌 [sgx.sh](https://github.com/TimMikeladze/sgx) — A CLI and web UI for sharing project memory with coding agents. Keep Markdown notes in git, attach them to files and symbols, and surface them as agents work. Browse Claude Code and Codex sessions alongside the code they changed.
 - 🎙️ [earpiece](https://github.com/TimMikeladze/earpiece) — Voice control for your Mac. A local MCP server that Claude's voice mode, or any MCP host, calls to start coding agents in their own worktrees, check in on them, send follow-ups and run CLI tools. Ships adapters for Orca, Claude Code, Codex and tmux; a new adapter is one file that maps actions to an app's CLI, and custom phrases run multi-step workflows across your projects.
 - 🕸️ [graphx](https://github.com/TimMikeladze/graphx) — Temporal GraphRAG for TypeScript. Define a graph once with Zod and get typed mutations, bitemporal history, vector and full-text retrieval, traversal and graph algorithms, an HTTP API with OpenAPI, React Query hooks and an MCP server — running on libSQL/SQLite, Postgres, DuckDB, the browser or Expo, with no codegen.
 - 🧊 [glasscn](https://github.com/TimMikeladze/glasscn) — A shadcn registry of glassmorphic components — Button, Card, Dialog, dock, charts, tables and full page blocks that keep shadcn's props and parts — installed as source with the shadcn CLI and themed entirely with CSS variables: 12 palettes, 7 materials, shape, motion and density presets, per-subtree theming and a live Theme Studio. React Native versions included.
