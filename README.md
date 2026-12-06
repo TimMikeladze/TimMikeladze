@@ -10,8 +10,9 @@
 
 ## Apps
 
-- 🛒 [atta.sh](https://atta.sh) — A shopping agent you can let spend money. It searches stores, compares products, fills the cart and checks out, with every step gated by an approval policy you set. Use it alone or in a workspace with a shared budget, roles and rules about who has to say yes.
 - 🧗 [LetsClimb.app](https://letsclimb.app) — A climbing app and the gym software behind it. Climbers log sends, track projects, follow a training plan and find gyms from a directory of ~3.7k around the world; gym staff run the front desk from the same database — point of sale, memberships, check-ins, route setting and the day's takings.
+- 🚂 [FROGPOINT](https://frogpoint.app) — Track inspection software for shortline and regional railroads. Inspectors walk the line with their phone, with or without signal, and the office follows each defect from finding to repair, with slow orders, remedial deadlines and FRA records kept in one place.
+- 🛒 [atta.sh](https://atta.sh) — A shopping agent that buys things for you. It searches stores, compares products, fills the cart and checks out, and asks first whenever a step needs your approval. Shop alone or with a team that shares a budget and decides who signs off on what.
 - 🎃 [Pumpkin Patch](https://pumpkins.sh) — A million procedurally grown pumpkins under a Halloween moon, drawn in the Charlie Brown special's ink-lined style. Walk the patch, claim one pumpkin, carve it with a knife, drill or a photo, and leave it glowing for everyone else — or walk it in VR. [(GitHub)](https://github.com/TimMikeladze/pumpkin)
 - 🎆 [firework.sh](https://firework.sh) — Design a firework shell and fire it over the water, choreographed to your music. Simulated on the GPU with WebGPU. [(GitHub)](https://github.com/TimMikeladze/fireworks)
 - 🔣 [ohmyascii](https://ohmyascii.vercel.app) — Turn a photo, SVG, logo or line of text into a rotatable, animated 3D ASCII render — or model, sculpt and paint your own shape, import an OBJ/STL, or compose whole animated 2D/3D worlds, with or without AI. Also ships as a shadcn registry component. [(GitHub)](https://github.com/TimMikeladze/ohmyascii)
@@ -70,6 +71,7 @@
 - 🎋 [GitHub Issue to Branch](https://github.com/TimMikeladze/github-issue-to-branch) — CLI tool to quickly create well-named branches from GitHub issues.
 - 📏 [React DevBar](https://github.com/TimMikeladze/react-devbar/) — A customizable floating toolbar for React applications.
 - ⏲️ [Fake Time Series](https://github.com/TimMikeladze/fake-time-series) — A flexible CLI tool for generating fake time series data.
+- 💽 [Disk Audit](https://github.com/TimMikeladze/disk-audit) — A macOS terminal tool for finding large files, comparing saved disk scans, and previewing deletions.
 - ⚔️ [YGOAPI](https://github.com/TimMikeladze/ygoapi) — TypeScript client for the YGOPRODeck API, a Yu-Gi-Oh! card database.
 - 🔥 [Typescript / React Package Starter](https://github.com/TimMikeladze/typescript-react-package-starter) — A modern starter-kit for creating & publishing TypeScript and/or React components packages to NPM. Batteries included.
 
