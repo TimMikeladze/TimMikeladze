@@ -73,7 +73,7 @@
 - 🎋 [GitHub Issue to Branch](https://github.com/TimMikeladze/github-issue-to-branch) — CLI tool to quickly create well-named branches from GitHub issues.
 - 📏 [React DevBar](https://github.com/TimMikeladze/react-devbar/) — A customizable floating toolbar for React applications.
 - ⏲️ [Fake Time Series](https://github.com/TimMikeladze/fake-time-series) — A flexible CLI tool for generating fake time series data.
-- 💽 [Disk Audit](https://github.com/TimMikeladze/disk-audit) — A macOS terminal tool for finding large files, comparing saved disk scans, and previewing deletions.
+- 🪄 [Broomstick](https://github.com/TimMikeladze/broomstick) — A macOS terminal tool for finding what takes up disk space. Browse folders as a list or treemap, search saved scans, compare them over time, and queue paths for deletion behind a typed confirmation.
 - ⚔️ [YGOAPI](https://github.com/TimMikeladze/ygoapi) — TypeScript client for the YGOPRODeck API, a Yu-Gi-Oh! card database.
 - 🔥 [Typescript / React Package Starter](https://github.com/TimMikeladze/typescript-react-package-starter) — A modern starter-kit for creating & publishing TypeScript and/or React components packages to NPM. Batteries included.
 
