@@ -2,7 +2,7 @@
 
 ## About
 
-- 📍 I live in [Seattle](https://en.wikipedia.org/wiki/Seattle) and frequently travel abroad.
+- 📍 I live in [Seattle](https://en.wikipedia.org/wiki/Seattle). My day job is in oil & gas.
 - 💻 My first line of code was written in 2006.
 - 🧩 I like to work with [graph data-structures](https://en.wikipedia.org/wiki/Graph_%28abstract_data_type%29), [time-series data](https://en.wikipedia.org/wiki/Time_series), and [DuckDB](https://duckdb.org/).
 - 🛠️ I build open-source packages and ship side-projects for fun.
